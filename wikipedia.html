@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <div class="central-text-logo">
+            <img src="./assets/Wikipedia-logo-v2.png" alt="wikipedia-logo">
+            <h1 class="text-logo">
+                <span>Wikipedia</span><br>
+                <strong>La enciclopedia libre</strong>
+            </h1>
+        </div>
+
+        <nav class="central-featured"> 
+               
+                    <a href="https://es.wikipedia.org/" class="language-card card-es">
+                    <strong>Español</strong>
+                    <small>
+                        "2.041.000+ "
+                        <span>artículos</span>
+                    </small>
+                </a>
+
+                
+                    <a href="https://es.wikipedia.org/"  class="language-card card-en">
+                    <strong>English</strong>
+                    <small>
+                        "7,031,000+ "
+                        <span>Articles</span>
+                    </small>
+                </a>
+
+                
+                
+                 <a href="https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8" class="language-card card-jp">
+                    <strong>日本語</strong>
+                    <small>
+                        "1,467,000+" 
+                        <span>記事</span>
+                    </small>
+                 </a>                   
+
+                <a href="https://de.wikipedia.org/wiki/Wikipedia:Hauptseite" class="language-card card-de">
+                    <strong>Deutsch</strong>
+                    <small>
+                        "3.036.000+"
+                        <span>Artikel</span>
+                    </small>
+                </a>
+
+                <a href="https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0" class="language-card card-ru">
+                    <strong>Русский</strong>
+                        <small>
+                            "2.041.000+"
+                            <span>статей</span>
+                        </small>
+                </a>
+
+                <a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal" class="language-card card-fr">
+                    <strong>Français</strong>
+                    <small>
+                        "2.699.000+ "
+                        <span>articles</span>
+                    </small>
+                </a>
+
+                <a href="https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5" class="language-card card-zh">
+                    <strong>中文</strong>
+                    <small>
+                        "1,491,000+"
+                        <span>条目 / 條目</span>
+                    </small>
+                </a>
+
+                <a href="https://it.wikipedia.org/wiki/Pagina_principale" class="language-card card-it">
+                    <strong>Italiano</strong>
+                    <small>
+                        "1.928.000+ "
+                        <span>voci</span>
+                    </small>
+                </a>
+
+                <a href="https://pl.wikipedia.org/wiki/Wikipedia:Strona_g%C5%82%C3%B3wna" class="language-card card-pl">
+                    <strong>Polski</strong>
+                    <small>
+                        "1.664.000+ "
+                        <span>haseł</span>
+                    </small>
+                </a>
+
+                <a href="https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal" class="language-card card-pt">
+                    <strong>Português</strong>
+                    <small>
+                        "1.151.000+ "
+                        <span>artigos</span>
+                    </small>
+                </a>
+        </nav>
+
+        <div class="search-container">
+            <form id="search-form" action="//www.wikipedia.org/search-redirect.php">
+                <fieldset>
+                    <div class="search-input-wrapper">
+                        <label for="searchInput" class="screen-reader-text">Search Wikipedia</label>
+                        <input id="searchInput" name="search" type="search" placeholder="buscar en Wikipedia">
+                        <select name="Language" id="selectLanguage">
+                            <option value="en" lang="en">English</option>
+                            <option value="es" lang="es">Español</option>
+                            <option value="fr" lang="fr">Français</option>
+                            <option value="ko" lang="ko">한국어</option>
+                            <option value="it" lang="it">Italiano</option>
+                            <option value="ja" lang="ja">日本語</option>
+                            <option value="pt" lang="pt">Português</option>
+                            <option value="zh" lang="zh">中文</option>
+                            <option value="ca" lang="ca">Català</option>
+                            <option value="eu" lang="eu">Euskara</option>
+                        </select>
+                    </div>
+
+                    <button class="search-button" type="submit">
+                        🔍
+                    </button>                  
+                </fieldset>   
+            </form>
+        </div>
+
+    <nav>
+        <div class="language-section">
+            <div class="language-header">
+                <button class="expand-button">
+                    <span>🌐Leer Wikipedia en tu idioma</span>
+                </button>
+            </div>
+
+            <div class="language-content">
+                <h2>1,000,000+ artículos</h2>
+                <ul class="language-list">
+                    <li><a href="#">English</a></li>
+                    <li><a href="#">Español</a></li>
+                    <li><a href="#">Français</a></li>
+                    <li><a href="#">Português</a></li>
+                    <li><a href="#">한국어</a></li>
+                    <li><a href="#">日本語</a></li>
+                    <li><a href="#">中文</a></li>
+                    <li><a href="#">Italiano</a></li>
+                    <li><a href="#">Català</a></li>
+                    <li><a href="#">Euskara</a></li>
+                </ul>
+            </div>
+        </div> 
+    </nav>   
+        
+    <hr>
+</main>
+<!--aqui-->
+  <footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <ul>
+                <li>
+                    <img src="./assets/Commons-logo.svg.png" alt="commons-logo">
+                    <a href="https://commons.wikimedia.org/wiki/Main_Page">Commons</a><br>
+                    <p>Colección multimedia libre</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikibooks-logo.svg.png" alt="wikilibros-logo">
+                    <a href="https://www.wikibooks.org/">Wikilibros</a><br>
+                    <p>Libros de contenido libre</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikiversity-logo.svg.png" alt="wikiversidad-logo">
+                    <a href="https://www.wikiversity.org/">Wikiversidad</a><br>
+                    <p>Plataforma educativa libre</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikisource-logo.svg.png" alt="wikisource-logo">
+                    <a href="https://wikisource.org/wiki/Main_Page">Wikisource</a><br>
+                    <p>Biblioteca de contenido libre</p>
+                </li>
+                <li>
+                    <img src="./assets/metawiki.png" alt="metawiki-logo">
+                    <a href="https://meta.wikimedia.org/wiki/Main_Page">Meta-Wiki</a><br>
+                    <p>Coordinación y documentación<br> comunitaria</p>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <ul>
+                <li>
+                    <img src="./assets/Wikivoyage-logo.svg.png" alt="wikiviajes-logo">
+                    <a href="https://www.wikivoyage.org/">Wikiviajes</a><br>
+                    <p>La guía de viajes libre</p>
+                </li>
+                <li>
+                    <img src="./assets/wikinews.png" alt="wikinews-logo">
+                    <a href="https://www.wikinews.org/">Wikinews</a><br>
+                    <p>Free New Source</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikiquote-logo.svg.png" alt="wikiquote-logo">
+                    <a href="https://www.wikiquote.org/">Wikiquote</a><br>
+                    <p>La colección de citas</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikispecies-logo.png" alt="wikispecies-logo">
+                    <a href="https://species.wikimedia.org/wiki/Main_Page">Wikispecies</a><br>
+                    <p>Directorio de especies libre</p>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <ul>
+                <li>
+                    <img src="./assets/Wiktionary_small.svg.png" alt="wikicionario-logo">
+                    <a href="https://www.wiktionary.org/">Wikicionario</a><br>
+                    <p>El diccionario libre</p>
+                </li>
+                <li>
+                    <img src="./assets/wikidata-logo.png" alt="wikidata-logo">
+                    <a href="https://www.wikidata.org/wiki/Wikidata:Main_Page">Wikidata</a><br>
+                    <p>Base de conocimiento libre</p>
+                </li>
+                <li>
+                    <img src="./assets/MediaWiki.svg.png" alt="mediawiki-logo">
+                    <a href="https://www.mediawiki.org/wiki/MediaWiki">MediaWiki</a><br>
+                    <p>Software wikilibre y abierto</p>
+                </li>
+                <li>
+                    <img src="./assets/Wikifunctions-logo.svg.png" alt="wikifunction-logo">
+                    <a href="https://www.wikifunctions.org/wiki/Wikifunctions:Main_Page">Wikifunctions</a><br>
+                    <p>Free function library</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="app-download-section">
+        <div class="support-wikipedia">
+            <p><img src="./assets/logo2.png" alt="Wikipedia Logo" class="wiki-logo">  Wikipedia es alojada por la Fundación Wikimedia, una organización sin fines de lucro que también alberga una gama de otros proyectos.</p>
+            <a href="https://donate.wikimedia.org/w/index.php?title=Special:LandingPage&country=MX&uselang=es&wmf_medium=portal&wmf_source=portalFooter&wmf_campaign=portalFooter" class="support-link">
+                Puedes apoyar nuestro trabajo con una donación.
+            </a>
+        </div><br>
+        
+        <div class="app-info">  
+            <p><img src="./assets/wiki-logo.png" alt="Wikipedia Logo" class="app-logo">  Descargar Wikipedia para Android o iOS</p>
+            <p class="app-description">
+                Guarda tus artículos favoritos para leerlos sin conexión, sincroniza tus listas de lectura en varios dispositivos y personaliza tu experiencia de lectura con la aplicación oficial de Wikipedia.
+            </p>
+            <a href="https://play.google.com/store/apps/details?id=org.wikipedia&referrer=utm_source%3Dportal%26utm_medium%3Dbutton%26anid%3Dadmob"><img src="./assets/google-play.png" alt="Google Play" class="googleplay-button"></a>
+            <a href="https://apps.apple.com/us/app/wikipedia/id324715238"><img src="./assets/appstore.png" alt="App Store" class="appstore-button"></a>  
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-info-group">
+            <hr>  
+
+            <p>&copy; 2025 Mi Enciclopedia. Todos los derechos reservados.</p>
+        
+        <div class="footer-links">
+            <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/es">Política de privacidad</a>
+            <a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/es">Términos de uso</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
